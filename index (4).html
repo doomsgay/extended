@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Thousand Little Stars</title>
+<meta name="claude:search" content="A New Year friendship letter that opens from an envelope into nine scrapbook pages, each with its own midnight-blue theme and font. Turn the pages and">
+<link href="https://fonts.googleapis.com/css2?family=Caveat&family=Exo+2&family=Special+Elite&family=Patrick+Hand&family=Kalam&family=Gochi+Hand&family=Quicksand&family=Indie+Flower&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;background:#0b1446;color:#fff;font:17px/1.6 Quicksand,sans-serif}
+.pg{display:none;min-height:100vh;padding:70px 14px 100px;place-items:center;animation:in .6s}.pg.on{display:grid}
+@keyframes in{from{opacity:0;transform:translateX(40px) rotate(1deg)}}@keyframes pop{to{transform:translateY(-160px) scale(2);opacity:0}}
+article{width:100%;max-width:620px;padding:24px 20px;border-radius:16px;box-shadow:0 14px 40px #000a;border:3px solid #9fd0ff;font-size:1.25rem;line-height:1.7}
+article p{white-space:pre-wrap;overflow-wrap:break-word;margin:12px 0}.d{font-size:2rem;text-align:center}
+h1{font:700 3.4rem/1.1 Caveat,cursive}#cover{text-align:center;background:radial-gradient(#fff 1.5px,transparent 2px) 0 0/60px 60px,#0b1446}
+button,a.b{font:700 1rem Quicksand,sans-serif;background:#fff;color:#0b1446;border:2px solid #9fd0ff;border-radius:40px;padding:10px 18px;margin:5px;cursor:pointer;text-decoration:none;display:inline-block}
+button:disabled{opacity:.4}.star{display:block;margin:0 auto}
+nav{position:fixed;inset:auto 0 0;display:flex;justify-content:space-between;align-items:center;background:#050a2bf2;padding:4px 6px calc(4px + env(safe-area-inset-bottom,0px));text-align:center}
+#top{position:fixed;z-index:2;left:6px;right:6px;top:calc(6px + env(safe-area-inset-top,0px));display:flex;justify-content:space-between}#top button{padding:5px 9px;margin:0 2px}
+.fx{position:fixed;z-index:9;font-size:2rem;pointer-events:none;animation:pop 1.4s forwards}
+
+.pg{position:relative;overflow:hidden;perspective:1200px;background-size:auto}
+.pg.on{animation:drift 30s linear infinite}
+@keyframes drift{to{background-position:480px 480px}}
+.pg.on article{animation:flip 1s cubic-bezier(.2,.8,.2,1) backwards,glow 3s 1s ease-in-out infinite alternate}
+@keyframes flip{from{opacity:0;transform:rotateY(-85deg) scale(.7)}}
+@keyframes glow{from{box-shadow:0 14px 40px #000a,0 0 6px #9fd0ff}to{box-shadow:0 18px 50px #000a,0 0 38px #9fd0ff}}
+article{position:relative;z-index:1}article:before,article:after{content:"";position:absolute;top:-13px;width:90px;height:26px;background:#cfd8eecc;transform:rotate(-24deg);left:-20px}article:after{left:auto;right:-20px;transform:rotate(24deg)}
+.pg:nth-of-type(even) article{border-style:dashed;border-radius:4px 34px}
+.on article p{animation:wipe 2.6s .7s ease-out backwards}@keyframes wipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+.d{animation:bob 2s ease-in-out infinite alternate}@keyframes bob{from{transform:translateY(3px) rotate(-7deg)}to{transform:translateY(-6px) rotate(7deg)}}
+.star{animation:beat 1.2s ease-in-out infinite alternate}@keyframes beat{to{transform:scale(1.18)}}
+#fall{position:fixed;inset:0;pointer-events:none;overflow:hidden}#fall span{position:absolute;top:-50px;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(115vh) rotate(360deg)}}
+.shoot{position:fixed;width:120px;height:2px;background:linear-gradient(90deg,transparent,#fff);pointer-events:none;animation:sh 1.3s ease-in forwards}
+@keyframes sh{from{transform:rotate(25deg)}to{transform:rotate(25deg) translateX(70vw);opacity:0}}
+#env{position:relative;width:260px;height:170px;margin:80px auto 20px;animation:bob 2.5s ease-in-out infinite alternate}
+#env i{position:absolute;inset:0;font-style:normal}.back{background:#7f9bd8;border-radius:8px}
+#env .paper{inset:12px 18px;background:#fff;display:grid;place-content:center;font-size:2rem;transition:transform .8s .6s}
+.front{background:#cfd8ee;clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}
+.flap{background:#9fb6e8;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .7s,z-index 0s .35s;z-index:2}
+#env .seal{inset:78px 0 auto;font-size:2.4rem;z-index:3;transition:opacity .3s}
+#env.open .flap{transform:rotateX(180deg);z-index:0}#env.open .paper{transform:translateY(-95px)}#env.open .seal{opacity:0}
+.pg.on article{animation:rise .7s ease-out backwards,glow 3s 1s ease-in-out infinite alternate}@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.on article p{animation:rise .9s .25s ease-out backwards}
+#env .paper{z-index:1}#env .front{z-index:2}#env .flap{z-index:3}#env .seal{z-index:4}#env.open .flap{z-index:0}
+.pg article .star{background:#ffd966;color:#0b1446;border:3px solid #0b1446;box-shadow:0 0 0 3px #fff,0 0 18px #ffd966;font-size:1.7rem;width:58px;height:58px;padding:0;margin:14px auto 4px}
+.say{position:fixed;z-index:10;left:50%;top:45%;translate:-50% -50%;width:max-content;max-width:88vw;text-align:center;background:#050a2b;color:#fff;border:3px solid #ffd966;border-radius:20px;padding:14px 22px;font:700 1.4rem Quicksand,sans-serif;animation:rise .4s}
+#race{position:fixed;inset:0;z-index:20;background:#050a2b;display:flex;flex-direction:column;justify-content:space-between;align-items:center;overflow:hidden}
+.fl{width:200%;height:64px;align-self:flex-start;background:conic-gradient(#fff 25%,#111 0 50%,#fff 0 75%,#111 0) 0 0/32px 32px;animation:fl .5s linear infinite}@keyframes fl{to{transform:translateX(-32px)}}
+.lights{display:flex;gap:12px;margin-top:18vh}.lights i{width:44px;height:44px;border-radius:50%;background:#333;border:3px solid #cfd8ee;animation:lit 2.8s step-end forwards}
+.lights i:nth-child(1){animation-name:l1}.lights i:nth-child(2){animation-name:l2}.lights i:nth-child(3){animation-name:l3}.lights i:nth-child(4){animation-name:l4}.lights i:nth-child(5){animation-name:l5}
+@keyframes l1{14%{background:#f22}100%{background:#333}}@keyframes l2{28%{background:#f22}100%{background:#333}}@keyframes l3{42%{background:#f22}100%{background:#333}}@keyframes l4{56%{background:#f22}100%{background:#333}}@keyframes l5{70%{background:#f22}100%{background:#333}}
+#race b{font:700 3.4rem Caveat,cursive;animation:show .5s 2.8s both}@keyframes show{from{opacity:0;transform:scale(.3)}}
+#race span{font-size:6rem;margin-bottom:12vh;animation:drive 2s 3s cubic-bezier(.5,0,.9,.6) both}@keyframes drive{from{transform:translateX(70vw) scaleX(1)}to{transform:translateX(-90vw) scaleX(1)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#fall,.shoot{display:none}}
+</style></head><body>
+<audio id="au" loop preload="none"></audio>
+<main><section class="pg on" id="cover"><div><div id="env" aria-hidden="true"><i class="back"></i><i class="paper">✨⭐✨</i><i class="front"></i><i class="flap"></i><i class="seal">⭐</i></div><h1>Extended</h1><button id="open">Enter ✨</button></div></section><section class="pg" style="background:radial-gradient(#fff 1.5px,transparent 2px) 0 0/55px 55px,#0b1446"><article style="font-family:'Caveat',cursive;background:#f7f9ff;color:#0b1446"><div class="d">🌙 ✨</div><p>this year is kinda happy, sad, happy, sad, happy, sad, in short messy 55555555 ✌️😝😝😝
+(sorri nalang daan sa wrong grammar HAHAHAHAHAH)
+
+But i just wanna say nga unexpected kaayo atong pag meet ayyy, like bagaa nimo og nawong oiiii HAHAHAHAHAH</p></article></section><section class="pg" style="background:conic-gradient(#fff 25%,#0b1446 0 50%,#fff 0 75%,#0b1446 0) 0 0/48px 48px"><article style="font-family:'Exo 2',cursive;background:#0b1446;color:#fff"><div class="d">🏎️ 🏁</div><p>To be honest lang, thank you kaayo sa pag enter sakong life, and honestly in a span of like less than a year, daghan na kaayo ka nabuhat sa ako, like mo support sa ako, pag comfort sa ako when no one else is around, telling me nga proud ka sa ako, which is all nga akong nangafriends, ur the one nga maka notice og little things sa ako.</p></article></section><section class="pg" style="background:repeating-linear-gradient(135deg,#05050a 0 22px,#1b1b2a 22px 44px)"><article style="font-family:'Special Elite',cursive;background:#e8ecf6;color:#111"><div class="d">🖤 🎸</div><p>I'm so sorry sa akong nangabuhat sa imo nga dili nimo bet or sa akong mga mistakes, honestly dili sad gud nako usahay mabantayan nga ginapasakitan na diay taka, and maybe subra ra sad kaayo ko sa akong ginabuhat</p></article></section><section class="pg" style="background:repeating-linear-gradient(90deg,#4a2515 0 70px,#2e140a 70px 76px)"><article style="font-family:'Patrick Hand',cursive;background:#e9f4ff;color:#2e140a"><div class="d">🍫 ☁️</div><p>Thankful gud kaayo ko sa imong gipangbuhatt kay akong ma ignan sa akong mga problems is either akong family or friends, pero mostly ikaw gud, and ako sang naganahan sa imo is like mo listen ka and give advice, even thou usahay wla kay maingon, i just want nga naay maminaw or mo stay lang bisan kadyot sa ako, andd ayunnnn naa ka, and ur presence is already enough for me</p></article></section><section class="pg" style="background:radial-gradient(circle at 80% 10%,#cfd8ee55,transparent 30%),#03061c"><article style="font-family:'Kalam',cursive;background:#14225c;color:#fff"><div class="d">⭐ 🌌</div><p>Akong mga ingon sa imo nga lab² kas taas, gwapa ka, kyut ka, bright ka, batak ka, printit 👀, buotan ka, and many more, is very² true jud kaayooo. Like, I'm not just saying those things para lang i-compliment ka or make u feel good, but because I genuinely see those things in u. Even though usahay dili sad ka makaingon ana sa imong self, I hope u know nga sa akong perspective, naa jud na tanan sa imo. I hope someday makita pud nimo sa imong self ang mga things nga akong makita sa imo, because u deserve to recognize those good things about urself too</p></article></section><section class="pg" style="background:repeating-linear-gradient(45deg,#cfd8ee 0 16px,#aebbe0 16px 32px)"><article style="font-family:'Gochi Hand',cursive;background:#fff;color:#1b2f6e"><div class="d">📸 🎀</div><p>I think ur pretty and beautiful gud ✌️😝, and I'm not just talking about ur looks ha, but also ur personality. Like, there's something about the way u carry urself and how u treat people nga maka appreciate jud ko nimo moreee. I don't really compliment people that much, pero whenever i do, i genuinely mean itttt. So if I tell u nga beautiful ka, just know nga dili ra na basta basta nga compliment HAHAHAHAHA. I really do see those things in u, and I hope u see them in urself tooooo</p></article></section><section class="pg" style="background:linear-gradient(#6fb6ff,#e9f4ff)"><article style="font-family:'Quicksand',cursive;background:#fff;color:#0b1446"><div class="d">☁️ 🕊️</div><p>For this coming 2027, I genuinely hope nga mas kind ang life sa imo. I hope u get to experience more happiness, achieve the things nga gusto nimo ma-achieve, and receive the same love and support nga gina hatag nimo sa other people. I hope dili kaayo ka mag overthink sa mga things, and please don't be too hard on urself haaa. U deserve good things pud, and I hope this year gives u more reasons to smile, more opportunities, and more memories nga worth remembering. Whatever challenges nga moabot, I hope u never forget nga capable ka of getting through them</p></article></section><section class="pg" style="background:radial-gradient(circle,#ffd966 2px,transparent 3px) 0 0/80px 80px,linear-gradient(#0b1446,#3d6fc4)"><article style="font-family:'Indie Flower',cursive;background:#f7f9ff;color:#0b1446"><div class="d">🎄 ⛄</div><p>And lastly, thank you jud kaayo for being one of the unexpected but memorable parts of my 2026. Thank you sa imong time, presence, patience, and all the little moments nga imong gi-share sa ako. Thank you for listening to my random stories, entertaining my nonsense, and making even ordinary days a little better. I appreciate u more than u probably know, and I hope we get to make more memories, have more random conversations, and mag PICTURE ta for GRADUATION (pls HAHAHAHAHHAHA ✌️😝) 👀👀. Amping always haaa, take care of urself, and don't forget nga lab² ka ni taas always and forever 😝👀</p></article></section><section class="pg" style="background:radial-gradient(#cfd8ee 1.5px,transparent 2px) 0 0/34px 34px,linear-gradient(#1b2f6e,#050a2b)"><article style="font-family:'Caveat',cursive;background:#e9f4ff;color:#0b1446"><div class="d">😝👀</div><p>Bahalag wa tay uyab basta importante kayyy buhiiiii HAHAHAHAHAHA
+
+Happy New Year Aishaaaaa 🎄🎄⛄⛄
+
+- From Taas</p><button id="mus" style="display:block;margin:8px auto">▶ Play the music</button></article></section></main>
+<nav><button id="prev">‹ Previous</button><div id="dots" aria-live="polite"></div><button id="next">Next ›</button></nav>
+<script>
+const $=i=>document.getElementById(i),pg=[...document.querySelectorAll('.pg')];let cur=0;
+function fx(t){const s=document.createElement('div');s.className='fx';s.textContent=t;s.style.cssText=`left:${10+Math.random()*30}%;top:65%`;document.body.append(s);setTimeout(()=>s.remove(),1500)}
+function go(n){cur=Math.max(0,Math.min(9,n));pg.forEach((p,i)=>p.classList.toggle('on',i==cur));$('dots').textContent=cur?'★'.repeat(cur)+'☆'.repeat(9-cur)+' '+(cur+1)+'/10':'1/10';$('prev').disabled=!cur;$('next').disabled=cur==9;scrollTo(0,0)}
+$('prev').onclick=()=>go(cur-1);$('next').onclick=$('open').onclick=()=>go(cur+1);go(0);
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,fall=document.createElement('div');fall.id='fall';document.body.append(fall);
+function scene(){const d=pg[cur].querySelector('.d'),set=d?[...new Intl.Segmenter().segment(d.textContent.replace(/ /g,''))].map(x=>x.segment):['⭐','✨','☁️'];fall.innerHTML='';
+for(let i=0;i<16;i++){const s=document.createElement('span');s.textContent=set[i%set.length];s.style.cssText=`left:${Math.random()*96}%;font-size:${12+Math.random()*16}px;opacity:.75;animation-duration:${7+Math.random()*9}s;animation-delay:-${Math.random()*14}s`;fall.append(s)}}
+const turn=go;go=n=>{turn(n);scene();if(cur==9)for(let i=0;i<14;i++)setTimeout(()=>fx(['🎆','🎉','⭐','🌟'][i%4]),i*250)};scene();
+$('open').onclick=()=>{$('env').classList.add('open');$('open').disabled=true;setTimeout(()=>{go(1);$('env').classList.remove('open');$('open').disabled=false},still?0:1700)};
+setInterval(()=>{if(still)return;const s=document.createElement('div');s.className='shoot';s.style.cssText=`left:${Math.random()*50}%;top:${Math.random()*40}%`;document.body.append(s);setTimeout(()=>s.remove(),1400)},2800);
+addEventListener('pointerdown',e=>{if(still)return;const s=document.createElement('div');s.textContent='✨';s.style.cssText=`position:fixed;z-index:9;pointer-events:none;left:${e.clientX-10}px;top:${e.clientY-14}px`;document.body.append(s);s.animate([{transform:'scale(.5)'},{transform:'translateY(-40px) scale(1.7)',opacity:0}],700).onfinish=()=>s.remove()});
+// Plays "about you.mp3" if it sits beside this page, otherwise the built-in tune
+const MUSIC="about%20you.mp3";
+const au=$('au'),m=$('mus');let ac,t,k=0,on=false;if(MUSIC)au.src=MUSIC;
+const notes=[262,392,494,659,220,330,440,523,175,349,440,523,196,294,392,494];
+function note(){const o=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime;o.type='triangle';o.frequency.value=notes[k++%16];g.gain.setValueAtTime(0,n);g.gain.linearRampToValueAtTime(.09,n+.03);g.gain.exponentialRampToValueAtTime(.001,n+1.6);o.connect(g).connect(ac.destination);o.start();o.stop(n+1.7)}
+const tune=()=>{if(!on||t)return;ac=ac||new AudioContext;ac.resume();note();t=setInterval(note,420)};
+m.onclick=()=>{on=!on;m.textContent=on?'⏸ Pause the music':'▶ Play the music';
+if(on){ac=ac||new AudioContext;ac.resume();au.play().catch(tune)}else{au.pause();clearInterval(t);t=0}};
+let racing=false;$('open').onclick=()=>{if(racing)return;if(!on)m.onclick();if(still){go(1);return}racing=true;
+const r=document.createElement('div');r.id='race';r.innerHTML='<div class="fl"></div><div class="lights">'+'<i></i>'.repeat(5)+'</div><b>Lights out!</b><span>🏎️</span><div class="fl"></div>';document.body.append(r);
+setTimeout(()=>{go(1);r.remove();racing=false},5000)};
+$('next').onclick=()=>cur?go(cur+1):$('open').onclick();
+function beep(f,at,d,type='square',v=.08,to=f){const o=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime+at;o.type=type;o.frequency.setValueAtTime(f,n);o.frequency.exponentialRampToValueAtTime(to,n+d);g.gain.setValueAtTime(v,n);g.gain.exponentialRampToValueAtTime(.001,n+d);o.connect(g).connect(ac.destination);o.start(n);o.stop(n+d)}
+const start=$('open').onclick;$('open').onclick=()=>{if(racing)return;start();if(!racing)return;
+for(let i=1;i<6;i++)beep(440,i*.39,.18);beep(880,2.8,.5);beep(60,3,1.2,'sawtooth',.12,420);beep(420,4.2,.8,'sawtooth',.12,90)};
+const move=go;go=n=>{const p=cur;move(n);if(!ac||cur==p||!p)return;beep(300,0,.25,'sine',.12,900);if(cur==9)for(let i=0;i<8;i++){beep(900,i*.45,.3,'sine',.07,1800);beep(160,i*.45+.3,.25,'triangle',.15,40)}};
+</script></body></html>
